@@ -1,0 +1,74 @@
+.related-overall{
+    background-color: #fff;
+}
+.related-wrapper {
+  display: flex;
+  width: 90%;
+  margin: auto;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  /* background-color: #fff;  */
+}
+
+.related-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border: 1px solid #fff;
+  border-left: 4px solid #2196F3;
+}
+
+.related-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.related-links {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.related-link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #007aff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.related-link:hover {
+  color: #005bb5;
+}
+
+.related-icon {
+  font-size: 1rem;
+}
+
+.copy-btn {
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 0.6rem 1.2rem;
+  color: #007aff;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 2rem;
+}
+
+.copy-btn:hover {
+  background: #f8f9fa;
+  border-color: #dcdcdc;
+
+}

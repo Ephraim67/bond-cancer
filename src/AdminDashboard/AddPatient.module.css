@@ -1,0 +1,215 @@
+.container {
+  background-color: #fff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  /* Simulating the card look from the screenshot */
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  font-family: 'Poppins', sans-serif;
+  max-width: 1000px;
+  margin: 2rem auto; /* Centers the form on the page */
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 2.5rem;
+}
+
+/* --- Form Layout --- */
+.formGrid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;    /* Space between rows */
+}
+
+.inputGroup {
+  width: 46%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroups {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* --- Input Styling --- */
+.input, .select {
+  padding: 12px 0; /* Minimal padding */
+  border: none;
+  border-bottom: 1px solid #E0E0E0; /* Underline only style mostly used in screenshot */
+  /* Actually screenshot shows full borders with very light grey, let's match that */
+  border: 1px solid #F0F0F0;
+  background-color: #fff; /* or #FAFAFA if slightly grey */
+  border-radius: 4px; /* Slight radius */
+  padding: 12px 15px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+}
+
+.input::placeholder {
+  color: #999;
+}
+
+/* --- Custom Select Dropdown Styling --- */
+.selectWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.select {
+  width: 100%;
+  appearance: none; /* Hides default browser arrow */
+  cursor: pointer;
+  background-color: #fff;
+}
+.addSelect{
+  height: 100px !important;
+}
+.selectIcon {
+    display: none;
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+  pointer-events: none; /* Let clicks pass through to select */
+}
+
+/* ... (Keep container, title, formGrid, inputGroup, etc.) ... */
+
+/* --- Updated Phone Input Styles --- */
+.phoneInput {
+  display: flex;
+  align-items: center;
+  border: 1px solid #F0F0F0;
+  border-radius: 4px;
+  padding: 5px 10px; /* Reduced padding slightly to fit flag */
+  gap: 8px;
+  height: 48px; /* Fixed height ensures alignment */
+  background-color: white;
+}
+
+.flagImg {
+  width: 24px;
+  height: 18px;
+  object-fit: cover;
+  border-radius: 2px;
+  border: 1px solid #eee;
+}
+
+/* Container for the select and arrow */
+.codeSelector {
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+}
+
+/* This allows the select to work but be invisible over the arrow */
+.hiddenSelect {
+  position: absolute;
+  opacity: 0; /* Hide the default ugly select box */
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  left: 0;
+  top: 0;
+}
+
+.tinyIcon {
+  font-size: 16px;
+  color: #555;
+  pointer-events: none; /* Let click pass to hiddenSelect */
+}
+
+.countryCode {
+  font-size: 14px;
+  color: #555;
+  font-weight: 500;
+  white-space: nowrap; /* Prevents code from breaking line */
+}
+
+.inputNoBorder {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  width: 100%; /* Ensures it fills space */
+}
+
+
+
+/* --- Footer Actions --- */
+.footerActions {
+  margin-top: 3rem;
+}
+
+.uploadLink {
+  font-size: 15px;
+  color: #777; /* The brackets color */
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.blueText {
+  color: #2196F3;
+}
+
+.saveButton {
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 30px; /* Fully rounded pill shape */
+  padding: 14px 40px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  box-shadow: 0 4px 10px rgba(33, 150, 243, 0.2);
+}
+
+
+.closeButton {
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 30px; /* Fully rounded pill shape */
+  padding: 14px 40px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  box-shadow: 0 4px 10px rgba(33, 150, 243, 0.2);
+}
+
+.saveButton:hover {
+  background-color: #1976D2;
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 768px) {
+  .formGrid {
+    flex-direction: column; /* Stack on mobile */
+  }
+
+  .inputGroup{
+    width: 100%;
+  }
+}

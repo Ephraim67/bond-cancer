@@ -1,0 +1,253 @@
+/* Variables for colors */
+:root {
+    --primary-blue: #2196F3;
+    --border-color: #ccc;
+    --text-color: #333;
+    --light-bg: #f9f9f9; /* Light background for the overall form */
+    --input-bg: #ffffff;
+    --placeholder-color: #888;
+}
+
+.partner-registration-container {
+    max-width: 100%;
+    margin: auto;
+    padding: 30px;
+    background-color: var(--light-bg); /* Light background for the form area */
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.main-title {
+    font-size: 2em;
+    font-weight: 700;
+    color: var(--text-color);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-subtitle {
+    font-size: 1.3em;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+/* ------------------------------------------- */
+/* --- Form Rows and Fields --- */
+/* ------------------------------------------- */
+.form-row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.form-field {
+    flex: 1; /* Each field takes up equal space */
+    display: flex;
+    flex-direction: column;
+}
+
+.form-field label {
+    font-size: 0.9em;
+    color: var(--text-color);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Base style for inputs and selects */
+.input-text,
+.input-select,
+.input-textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 1em;
+    box-sizing: border-box;
+    background-color: var(--input-bg);
+    color: var(--text-color);
+}
+
+.input-text::placeholder,
+.input-textarea::placeholder {
+    color: var(--placeholder-color);
+}
+
+.input-select {
+    height: 45px; /* Consistent height for select */
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="%23888888" d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    padding-right: 40px; /* Make space for the arrow */
+}
+
+.input-textarea {
+    resize: vertical; /* Allow vertical resizing */
+    min-height: 100px; /* Minimum height for textarea */
+}
+
+/* Full width field specific styling (e.g., textarea, single address line) */
+.full-width-field {
+    flex-basis: 100%;
+}
+
+
+/* Company URL Input Group */
+.input-group-url {
+    display: flex;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--input-bg);
+    overflow: hidden; /* Ensures prefix and input align within border */
+}
+
+.url-prefix {
+    background-color: #e9ecef; /* Light grey background for prefix */
+    padding: 12px 15px;
+    font-size: 1em;
+    color: #555;
+    white-space: nowrap; /* Prevents text wrap */
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+}
+
+.url-input {
+    border: none; /* Remove border from input inside group */
+    border-radius: 0;
+    flex-grow: 1; /* Allow input to take remaining space */
+}
+
+/* Phone Number Group Styling */
+.phone-input-group {
+    display: flex;
+    width: 100%;
+    border: 1px solid var(--border-color); /* Apply border to the group */
+    border-radius: 6px;
+    background-color: var(--input-bg);
+}
+
+.input-country-code {
+    flex-shrink: 0;
+    width: 100px; /* Fixed width for the country code */
+    border: none; /* Remove individual border */
+    border-right: 1px solid var(--border-color); /* Separator line */
+    border-radius: 6px 0 0 6px; /* Rounded corners only on left */
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    padding-right: 30px;
+    height: 43px; /* Match input height */
+}
+
+.phone-number-input {
+    flex-grow: 1;
+    border: none; /* Remove individual border */
+    border-radius: 0 6px 6px 0; /* Rounded corners only on right */
+}
+
+
+/* ------------------------------------------- */
+/* --- Map Placeholder --- */
+/* ------------------------------------------- */
+.map-placeholder {
+    width: 100%;
+    height: 70vh; /* Height for the map image */
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+
+/* ------------------------------------------- */
+/* --- Terms & Privacy Text --- */
+/* ------------------------------------------- */
+.terms-privacy-text {
+    font-size: 0.9em;
+    color: #777;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+
+.terms-privacy-text a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.terms-privacy-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* ------------------------------------------- */
+/* --- Register Now Button --- */
+/* ------------------------------------------- */
+.register-now-button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.register-now-button:hover {
+    background-color: #1a7bbd; /* Slightly darker blue */
+}
+
+/* ------------------------------------------- */
+/* --- Mobile Responsiveness --- */
+/* ------------------------------------------- */
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .url-prefix {
+        flex-shrink: 0;
+        width: auto;
+        border-right: none; /* Remove border on smaller screens if stacked */
+        border-bottom: 1px solid var(--border-color);
+        border-radius: 6px 6px 0 0; /* Rounded top corners */
+    }
+    .input-group-url {
+        flex-direction: column;
+        border: none; /* Remove group border if prefix is separate */
+    }
+    .url-input {
+        border: 1px solid var(--border-color); /* Add border back to input */
+        border-radius: 0 0 6px 6px; /* Rounded bottom corners */
+    }
+
+    .phone-input-group {
+        flex-direction: column;
+        border: none;
+    }
+    .input-country-code {
+        width: 100%;
+        border: 1px solid var(--border-color);
+        border-bottom: none;
+        border-radius: 6px 6px 0 0;
+        height: auto; /* Allow height to adjust */
+        padding: 12px 15px;
+    }
+    .phone-number-input {
+        border: 1px solid var(--border-color);
+        border-radius: 0 0 6px 6px;
+    }
+    .main-title {
+        font-size: 1.5em;
+    }
+}

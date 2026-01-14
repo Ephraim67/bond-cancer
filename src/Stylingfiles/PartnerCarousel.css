@@ -1,0 +1,78 @@
+.partner-carousel-section {
+  width: 90%;
+  margin: auto;
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.carousel-heading {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* fixes spacing between slides */
+.carousel-card-wrapper {
+  padding: 10px;
+}
+
+
+.slick-prev:before,
+.slick-next:before {
+  color: black !important;
+  font-size: 28px !important;
+}
+
+
+
+.partner-card-caro {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  height: 100%;
+}
+
+.partner-logo {
+  object-fit: cover;
+  width: 100%;
+}
+.partner-logo img{
+  width: 100%;
+}
+
+.partner-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #0050b8;
+  margin-bottom: 10px;
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.partner-text {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.arrow {
+  font-size: 18px;
+}
+
+@media (max-width: 1000px){
+  /* .partner-card-caro {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    
+    margin-right: 3rem;
+    margin-left: 10rem;
+    outline: 2px solid red;
+  } */
+
+}

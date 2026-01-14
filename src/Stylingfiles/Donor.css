@@ -1,0 +1,479 @@
+.tochange{
+  background-color: #FAF9F6;
+}
+
+.donation-wrapper {
+  width: 90%;
+  margin: auto;
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+  color: #222;
+}
+.cardrowy {
+  display: flex;
+  width: 20%;
+  justify-content: space-between;
+  margin-left: 2rem;
+}
+
+/* Titles */
+.donation-title {
+ font-family: Montserrat;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  line-height: 50px;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #232A2F;
+
+}
+
+.donation-subtext {
+ font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 25px;
+  letter-spacing: 0.15%;
+  color: #232A2F;
+
+}
+
+/* Steps */
+.steps-container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin: 40px 0;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  padding-right: 2rem;
+  background-color: #FAF9F6;
+}
+
+.step-item {
+  text-align: center;
+}
+
+.step-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #d6e8f9;
+  color: #555;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  margin: 0 auto;
+}
+
+.active-step {
+  background: #d9ecff;
+  color: #007bff;
+  border-color: #aed7ff;
+}
+
+.step-label {
+ font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.5%;
+  text-align: center;
+  color: #777;
+
+}
+
+/* Amount Buttons */
+.donation-question {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: 0%;
+  color: #232A2F;
+}
+
+.donation-select-text {
+  margin: 10px 0 20px;
+  color: #232A2F;
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 25px;
+  letter-spacing: 0.15%;
+
+}
+
+.amount-button-group {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.amount-btn {
+  padding: 12px 28px;
+  border: 1.5px solid #dcdcdc;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.25s ease;
+}
+
+.amount-btn:hover {
+  border-color: #bbb;
+}
+
+.amount-btn.active {
+  background-color: #f1f8ff;
+  border-color: #007bff;
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* Manual Entry */
+.manual-text {
+  margin-bottom: 10px;
+  color: #232A2F;
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 25px;
+  letter-spacing: 0.15%;
+
+}
+
+.manual-input {
+  width: 150px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1.5px solid #dcdcdc;
+  outline: none;
+  font-size: 16px;
+}
+.manual-input:focus {
+  border-color: #2196F3;
+}
+
+
+
+/* Container for the entire form */
+.donation-contain {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Titles */
+.donation-contain .section-title {
+   font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: 0%;
+  color: #232A2F;
+
+}
+
+/* ------------------------------------------- */
+/* --- Donation Options FLEX Container --- */
+/* ------------------------------------------- */
+.donation-options-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.donation-card {
+    flex: 1 1 calc(50% - 10px);
+    max-width: calc(50% - 10px);
+
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    min-height: 100px;
+}
+
+/* 👈 KEY CHANGES HERE for the heart icon wrapper */
+.heart-icon-wrapper {
+    flex-shrink: 0;
+    width: 40px; /* Adjust size for the circle */
+    height: 40px; /* Adjust size for the circle */
+    margin-right: 15px;
+    background-color: #2196F3; /* Solid blue background */
+    border-radius: 50%; /* Makes it a circle */
+    display: flex; /* Use flexbox to center the icon */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+}
+
+.heart-icon {
+    width: 24px; /* Size of the icon inside the circle */
+    height: 24px; /* Size of the icon inside the circle */
+    color: white; /* White color for the outlined icon */
+}
+
+.donation-text {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 0.15%;
+    color: #232A2F;
+
+}
+
+.donation-text strong {
+    font-weight: 700;
+    color: #333;
+}
+
+/* ------------------------------------------- */
+/* --- Radio Group for "In Memory" --- */
+/* ------------------------------------------- */
+.radio-group {
+    display: flex;
+    gap: 30px;
+    margin-top: 15px;
+    margin-bottom: 40px;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 1em;
+    color: #333;
+}
+
+.radio-label input[type="radio"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    margin-right: 8px;
+    transition: border 0.2s ease;
+    flex-shrink: 0;
+}
+
+.radio-label input[type="radio"]:checked {
+    border: 6px solid #2196F3;
+}
+
+/* ------------------------------------------- */
+/* --- Buttons --- */
+/* ------------------------------------------- */
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.button {
+    padding: 12px 25px;
+    border-radius: 32px;
+    font-size: 16px;
+    font-family: poppins;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.primary-button {
+    background-color: #2196F3;
+    color: white;
+    border: 1px solid #2196F3;
+}
+
+.primary-button:hover {
+    background-color: #2196F3;
+    border-color: #2196F3;
+}
+
+.secondary-button {
+    background-color: white;
+    color: #444;
+    border: 1px solid #ccc;
+}
+
+.secondary-button:hover {
+    background-color: #f0f0f0;
+}
+
+/* ------------------------------------------- */
+/* --- Media Query for Responsiveness --- */
+/* ------------------------------------------- */
+@media (max-width: 768px) {
+    .donation-options-flex {
+        flex-direction: column;
+    }
+
+    .donation-card {
+        max-width: 100%;
+        flex-basis: 100%;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .button {
+        width: 100%;
+    }
+}
+
+
+
+/* Responsive */
+@media (max-width: 600px) {
+  .steps-container {
+    gap: 30px;
+  }
+
+  .amount-button-group {
+    flex-wrap: wrap;
+  }
+}
+
+
+
+/* DONATION THREE SECTION */
+
+/* ------------------------------------------- */
+/* --- Main Container and Text Styles --- */
+/* ------------------------------------------- */
+.stepper-container {
+    width: 90%;
+    margin: auto;
+    margin-top: 4rem;
+     background-color: #FAF9F6;
+    font-family: Montserrat;
+    padding-bottom: 2rem;
+}
+
+.mainy-title {
+  font-family: Montserrat;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  line-height: 50px;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+ 
+
+}
+
+.confirmation-text {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 0.15%;
+
+}
+
+.confirmation-text strong {
+    font-weight: 700;
+}
+
+
+/* ------------------------------------------- */
+/* --- Progress Stepper Layout --- */
+/* ------------------------------------------- */
+.progress-stepper {
+    display: flex;
+    align-items: center; /* Vertically align the circles and connectors */
+    justify-content: space-between;
+    width: 95%; /* Adjust width as needed for the layout */
+    padding-top: 2rem; /* Space above the stepper */
+}
+
+/* ------------------------------------------- */
+/* --- Individual Step Styles --- */
+/* ------------------------------------------- */
+.step-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    z-index: 1; /* Keep steps above the connector lines */
+}
+
+.step-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2em;
+    font-weight: 600;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+/* Base styles for inactive/future steps (Step 3) */
+.step-circle {
+    background-color: #e0f2ff; /* Light blue background */
+    color: #88ccee; /* Light blue text color */
+    border: 1px solid #88ccee;
+}
+
+/* Styles for the CURRENT step (Step 2) */
+.step-wrapper.current .step-circle {
+    background-color: #007bff; /* Darker blue background */
+    color: white; /* White text/number */
+    border: 1px solid #007bff;
+}
+
+/* Styles for the COMPLETED step (Step 1) */
+.step-wrapper.completed .step-circle {
+    background-color: white; /* White background */
+    color: #007bff; /* Darker blue icon/text color */
+    border: 1px solid #007bff;
+}
+
+/* Style the checkmark icon in completed step (Step 1) */
+.step-icon {
+    font-size: 24px;
+    color: #007bff;
+}
+
+.step-label {
+    font-size: 0.9em;
+    color: #444;
+}
+
+/* ------------------------------------------- */
+/* --- Connector Line Styles --- */
+/* ------------------------------------------- */
+.connector {
+    flex-grow: 1;
+    height: 2px;
+    background-color: #ccc; /* Default color for future steps */
+    margin: 0 10px;
+    transition: background-color 0.3s ease;
+}
+
+/* Connector line that connects completed steps */
+.completed-connector {
+    background-color: #007bff; /* Blue color for completed connectors */
+}

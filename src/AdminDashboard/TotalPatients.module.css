@@ -1,0 +1,229 @@
+.container {
+  background-color: #F8F9FA;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* --- Header --- */
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.headerText h2 { font-size: 24px; margin-bottom: 5px; font-weight: 600; }
+.headerText p { color: #777; font-size: 14px; }
+
+.headerActions {
+  display: flex;
+  gap: 1rem;
+}
+
+.btnPrimary {
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btnOutline {
+  background-color: transparent;
+  color: #2196F3;
+  border: 1px solid #2196F3;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* --- Stats Cards --- */
+/* ... Keep existing styles for .container, .headerRow, etc. ... */
+
+/* --- Stats Cards --- */
+.statsGrid {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.statCard {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  flex: 1;
+  min-width: 200px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+  border: 1px solid #eee; /* Default border */
+  cursor: pointer;        /* Makes it look clickable */
+  transition: all 0.2s ease; /* Smooth transition for color change */
+}
+
+/* --- NEW: Active State Style --- */
+.statCardActive {
+  background-color:  #B1DCFF33;
+  border: 1px solid #2196F3;
+  color:  #2196F3;
+}
+
+.statCard:hover {
+   background-color:  #B1DCFF33;
+   color:  #2196F3;
+  /* Optional: Slight hover effect if not selected */
+  border-color: #B1DCFF;
+}
+
+.iconWrapper {
+  width: 40px; height: 40px;
+  background-color: #E3F2FD;
+  color: #2196F3;
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+
+
+.cardTitle { color: #777; font-size: 14px; margin-bottom: 5px; }
+.cardTitle:hover{
+    color: #2196F3;
+}
+.cardCount { font-size: 28px; font-weight: 600; }
+
+/* ... Keep rest of table styles ... */
+/* --- Table Card Section --- */
+.tableCard {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+  min-height: 500px;
+}
+
+/* Filter */
+.filterRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1.5rem;
+}
+
+.filterBox {
+  position: relative;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+}
+
+.activeFilter {
+  font-weight: 600;
+  color: #333;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%; right: 0;
+  background: white;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  width: 150px;
+  z-index: 10;
+  margin-top: 5px;
+}
+
+.menuLink {
+  text-decoration: none; /* Removes underline */
+  color: inherit;        /* Keeps original text color */
+  display: block;        /* Makes the whole area clickable */
+  width: 100%;
+}
+
+.dropdownMenu div {
+  padding: 10px 15px;
+  transition: background 0.2s;
+}
+
+.dropdownMenu div:hover { background-color: #f5f5f5; color: #2196F3; }
+
+/* Table Styling */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  padding: 15px 10px;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+
+.table th {
+  color: #888;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.checkboxCol { width: 40px; text-align: center; }
+
+.boldText { font-weight: 500; color: #333; }
+.orangeText { color: #FF9800; font-weight: 500; }
+
+/* Status Badges */
+.statusBadge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.active { color: #2196F3; background-color: transparent; } /* Screenshot looks just text colored, maybe subtle bg? */
+/* Actually screenshot shows plain text color for status, let's adjust */
+.active { color: #2196F3; font-weight: 600; }
+.recovered { color: #4CAF50; font-weight: 600; }
+.pending { color: #FF9800; font-weight: 600; }
+
+/* Action Menu */
+.actionCell { position: relative; text-align: center; }
+.actionIcon { cursor: pointer; color: #888; }
+
+.actionPopup {
+  position: absolute;
+  right: 100%; top: 0;
+  background: white;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  width: 120px;
+  z-index: 50;
+  text-align: left;
+  overflow: hidden;
+}
+
+.actionPopup div {
+  padding: 10px 15px;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.actionPopup div:hover { background-color: #f9f9f9; color: #2196F3; }
+.deleteOption:hover { color: #FF5252 !important; background-color: #FFF0F0 !important; }

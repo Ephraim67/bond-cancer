@@ -1,0 +1,231 @@
+.online{
+    width: 100%;
+}
+.mininav{
+    width: 100%;
+    display: flex;
+    border-bottom: 0.6px solid #777777;
+}
+.newi{
+    display: flex;
+    width: 12%;
+    margin-left: 5rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.navvy2{
+    width: 90%;
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+    margin-top: 2rem;
+     margin-bottom: 1rem;
+    
+    
+}
+.linon{
+    border-bottom: 0.6px solid #777777;
+   
+
+}
+.cold{
+    display: flex;
+    width: 30%;
+    justify-content: space-between;
+
+    
+}
+.coldgrey{
+    color: #777777;
+    margin-left: 1rem;
+}
+.onbutton{
+     color: #ffff;
+     display: flex;
+     font-size: 16px;
+     font-weight: 600;
+     
+ 
+
+}
+.crumb-1{
+    padding-left: 2rem;
+}
+.navvy2 button{
+    text-decoration: none;
+    background-color: #2196F3;
+    border: #2196F3;
+    border-radius: 32px;
+    padding: 11px;
+    display: flex;
+    justify-content: flex-end;
+    width: 20%;
+    align-content: center;
+    justify-content: center;
+   
+}
+.cold li a{
+    
+}
+a{
+    text-decoration: none;
+}
+.crumb-icon{
+    margin-right: 2rem;
+
+}
+
+.post-container {
+  max-width: 90%;
+  margin: auto;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.post-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* HEADER SECTION */
+.post-header {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.avatar img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-name {
+  font-weight: 600;
+  margin: 0;
+}
+
+.post-time {
+  font-size: 14px;
+  color: #888;
+  margin: 0;
+}
+
+/* STATS SECTION */
+.post-stats {
+  display: flex;
+  gap: 25px;
+  font-size: 14px;
+  color: #555;
+  margin: 20px 0 30px;
+}
+
+.post-stats span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* CONTENT SECTION */
+.post-content p {
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* LOGIN SECTION */
+.login-section {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.login-section p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.login-section a {
+  color: #0073ff;
+  text-decoration: none;
+  font-weight: 600;
+  
+}
+
+.reply-box {
+  width: 100%;
+  height: 120px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  resize: none;
+  outline: none;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.logn{
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 12px 26px;
+  font-size: 15px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 15px;
+  float: right;
+  /* margin-bottom: 4rem; */
+}
+
+.logn-btn:hover {
+  background: #0069d9;
+}
+
+
+@media (max-width: 1000px){
+.mininav{
+  
+}
+.newi{
+  width: 30%;
+  margin-left: 2rem;
+  
+}
+.cold{
+  width: 95%;
+}
+.linon{
+  width: 100%;
+  /* flex-direction: column; */
+}
+.navvy2{
+  width: 90%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  height: 10vh;
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+  
+  /* flex-direction: column; */
+  
+}
+.navvy2 button{
+  margin-top: 2rem;
+  width: 60%;
+}
+.crumb-icon{
+  /* outline: 2px solid red; */
+  margin: 0px 10px;
+}
+}
+
+
+

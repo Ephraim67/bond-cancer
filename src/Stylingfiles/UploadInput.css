@@ -1,0 +1,26 @@
+.upload-wrapper {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.upload-btn {
+  /* background: #6c63ff; */
+  color: #2196F3;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  width: fit-content;
+  transition: 0.2s;
+  margin-top: 1.5rem;
+}
+
+.upload-btn:hover {
+  /* background: #584df0; */
+}
+
+.file-name {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+}

@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+*{
+  padding:0;
+  margin:0;
+  box-sizing:border-box;
+}
+body{
+
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  width: 100%;
+}
+
+.row, .rowy{
+    background-color: #faf9f6;
+    width: 100%;
+   
+}
+.row-slide{
+    display: flex;
+    width: 90%;
+    margin: auto;
+    justify-content: space-between;
+    list-style: none;
+    margin-top: 1rem;
+    text-decoration: none;
+     padding: 20px 15px 20px 15px;
+
+}
+.row-slide li a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: #FFFFFF;
+    padding: 10px 16px 10px 16px;
+    border-radius: 25px;
+}
+.hero-slide-privacy{
+    position: relative;
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+      background: linear-gradient(
+        rgba(0, 0, 0, 0.5), 
+        rgba(0, 0, 0, 0.5)
+      ),
+      url('../Assets/banner1.jpg') center/cover no-repeat;
+}
+    
+
+.hero-slide-privacy h1{
+    position: relative;
+    font-family: Montserrat, sans-serif;
+    font-weight: 800;
+    font-size: 45px;
+    line-height: 65px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+
+}
+.hero-slide-privacy p{
+    position: relative;
+    font-family: Montserrat, sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 0.15%;
+    text-align: center;
+
+}
+.privy{
+    display: flex;
+    width: 90%;
+    margin: auto;
+    padding: 3rem 0rem 3rem 0rem;
+}
+.privy h4{
+    width: 20%;
+
+}
+.privy li a{
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 38px;
+    letter-spacing: 0%;
+    color: #2196F3;
+    
+
+}
+
+
+.privy-questions{
+    width: 60%;
+    margin-left: 2rem;
+    list-style: none;
+}
+.overview{
+    width: 90%;
+    margin: auto;
+    
+    
+}
+.overview-all{
+    background-color: #B1DCFF33;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+
+}
+.overview p{
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 30px;
+    letter-spacing: 0.15%;
+    padding-bottom: 2rem;
+
+
+}
+.overview h2{
+    font-family: Montserrat, sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 50px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+
+}
+.contact a{
+    text-decoration: none;
+    color: #2196F3;
+}
+.homely{
+    color: black;
+}
+
+
+/* Responsive */
+@media (max-width: 1000px) {
+
+
+    .row-slide{
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100vh;
+       
+    }
+    .row-slide li{
+        
+        
+        
+    }
+  .partner-facts-card {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .facts-logo-box {
+    width: 100%;
+    height: 140px;
+    border-radius: 8px;
+  }
+}

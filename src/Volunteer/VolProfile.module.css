@@ -1,0 +1,158 @@
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.avatar {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.avatar img{
+    width: 100%;
+    height: 100%;
+}
+
+.info {
+  flex: 1;
+  margin-left: 1rem;
+}
+.info h2 {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    color: #232A2F;
+    line-height: 29px;
+    letter-spacing: 0.15%;
+}
+.info p {
+        font-family: Poppins;
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 0.5%;
+        color: #777777;
+
+}
+.moni {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.badge {
+    margin-top: 0.1rem;
+
+}
+
+.saveBtn {
+  background: #ffff;
+  border: 1px solid #2196F3;
+  padding: 0.6rem 1rem;
+  border-radius: 32px;
+  cursor: pointer;
+  font-family: Poppins;
+  font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 0.15%;
+    text-align: center;
+    color: #2196F3;
+
+}
+
+.tabs {
+  
+        margin: 3rem 0;
+        padding: 5px;
+        border: 1px solid #ccc;
+   
+
+}
+.pers{
+    display: flex;
+    justify-content: space-between;
+     width: 100%;
+     width: 90%;
+    margin: auto;
+     
+}
+
+.tab {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-weight: bold;
+  color: #555;
+  width: 45%;
+}
+
+.active {
+ background-color: #B1DCFF33;
+ color: #2196F3;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+select {
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  font-size: 1rem;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='5'%3E%3Cpath fill='black' d='M0 0l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 10px 5px;
+}
+
+select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0,123,255,0.2);
+}
+
+option {
+  padding: 0.5rem;
+}
+
+

@@ -1,0 +1,38 @@
+.breadcrumb-container {
+  width: 95%;
+  margin: auto;
+  display: flex;
+  font-family: Poppins;
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  
+}
+.cardrow {
+  display: flex;
+  width: 30%;
+  justify-content: space-between;
+  margin-left: 2rem;
+}
+ul li{
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    color: black;
+}
+.crumb {
+  font-size: 14px;
+  color: #6f6f6f;
+}
+
+.crumb-icon {
+  font-size: 10px;
+  color: #a8a8a8;
+}
+
+.crumb.activ {
+  font-weight: bold;
+  color: #000;
+}
+
+

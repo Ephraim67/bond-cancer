@@ -1,0 +1,102 @@
+.container {
+  background-color: #fff;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  font-family: 'Poppins', sans-serif;
+  max-width: 900px; /* Adjust as needed */
+  margin: 2rem auto;
+  color: #333;
+}
+
+/* --- Header (Image & Edit) --- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.profileImageWrapper {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #E3F2FD; /* Light blue border from screenshot */
+}
+
+.profileImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.editButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  color: #2196F3;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.emailTag {
+  display: inline-block;
+  background-color: #F5F5F5;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 3rem; /* Space before details start */
+}
+
+/* --- Details List Styling --- */
+.detailsList {
+  display: flex;
+  flex-direction: column;
+  gap: 25px; /* Space between rows */
+}
+
+.detailRow {
+  display: flex;
+  align-items: flex-end; /* Aligns text to the bottom of the dotted line */
+  justify-content: space-between;
+  font-size: 15px;
+}
+
+.label {
+  font-weight: 600;
+  color: #333;
+  min-width: 150px; /* Ensures labels align vertically */
+}
+
+/* The Magic Dotted Line */
+.dotsLeader {
+  flex: 1; /* Takes up all available space */
+  border-bottom: 2px dotted #E0E0E0;
+  margin: 0 15px; /* Space from label and value */
+  margin-bottom: 4px; /* Adjust vertical alignment with text baseline */
+}
+
+.value {
+  font-weight: 500;
+  color: #555;
+  text-align: right;
+}
+
+/* Specific Value Styles */
+.activeStatus {
+  color: #4CAF50; /* Green for Active */
+}
+
+.valueDropdown {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 500;
+  color: #555;
+  cursor: pointer;
+}

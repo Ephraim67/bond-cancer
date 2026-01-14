@@ -1,0 +1,149 @@
+.partner-details-container {
+  width: 100%;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+.partdetails{
+    width: 100%;
+
+}
+/* Top banner image */
+.partner-banner{
+  width: 100%;
+  object-fit: cover;
+  
+}
+.partner-banner img {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Title and description */
+.partner-info-section {
+  width: 90%;
+  margin: auto;
+  margin-top: 2rem;
+  
+}
+
+.partner-info-section h2 {
+  width: 90%;
+  margin: auto;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.partner-info-section p {
+  font-size: 16px;
+  color: #444;
+   width: 90%;
+  margin: auto;
+  
+}
+
+/* Facts section */
+.partner-facts-card {
+  display: flex;
+  gap: 20px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #d7e7ff;
+  padding: 20px;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+  margin-top: 2rem;
+}
+
+/* Logo area */
+.facts-logo-box {
+  background: #0e72e3;
+  height: 160px;
+  width: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px 0 0 8px;
+}
+
+.facts-logo-box img {
+  width: 70%;
+}
+
+/* Text area */
+.facts-text-box h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.facts-text-box ul {
+  padding-left: 20px;
+}
+
+.facts-text-box li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .partner-facts-card {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .facts-logo-box {
+    width: 100%;
+    height: 140px;
+    border-radius: 8px;
+  }
+}
+.breadpart{
+  width: 90%;
+  margin: auto;
+  margin-top: 2rem;
+}
+.breadpart h4{
+  font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: 0%;
+     width: 90%;
+    margin: auto;
+  
+}
+.breadpart p{
+  font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 0.15%;
+    margin-bottom: 2rem;
+     width: 90%;
+     margin: auto;
+
+  
+}
+.breadpart li a{
+  font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 38px;
+    letter-spacing: 0%;
+    color: #2196F3;
+    list-style: none;
+     width: 90%;
+     margin: auto;
+
+  
+}
+.breadpart a{
+    color: #2196F3;
+     width: 90%;
+  margin: auto;
+}
